@@ -1,0 +1,5 @@
+/*
+!/Assets/
+!/Build/
+!/ProjectSettings/
+!/Packages/
